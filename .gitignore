@@ -1,0 +1,28 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Scrapy state
+.scrapy/
+
+# Crawl outputs
+*.jl
+*.csv
+*.json
+*.log
+
+# Keep source config/examples
+!scrapy.cfg
+!requirements.txt
+
+# Parallel working dirs
+parallel_run/
+checkins/
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
